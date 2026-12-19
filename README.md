@@ -13,7 +13,7 @@ Podíamos escrever código até no bloco de notas (!), mas ia ser muito chato. N
 
 Acede ao editor [aqui](https://ritapatacas.github.io/lab-jszerojogo). O ponto de partida do jogo já lá está.
 
-Descobre [aqui](https://ritapatacas.github.io/lab-jszerojogo/students/?doc=students/game.md#como-trabalhar) como usar o editor (correr, guardar, abrir).
+Descobre [aqui](https://ritapatacas.github.io/lab-jszerojogo/students/?doc=students/game.md#duvidas) como usar o editor (correr, guardar, abrir).
 
 Na próxima sessão podes estar noutro computador: no fim de cada sessão, **guarda o teu `game.js` e põe-no no Google Drive ou no Classroom**. Na sessão seguinte, descarrega-o e abre-o no editor com **Abrir**.
 
@@ -35,7 +35,7 @@ Um editor que corre todo no browser: não precisas de instalar nada. O código f
 
 #### 2. Codespaces
             
-Este é um editor do **GitHub?** - um site onde se guarda código. Cada projeto é um **repositório**: uma pasta online, com o histórico de todas as alterações. 
+Este é um editor do **GitHub**, um site onde se guarda código. Cada projeto é um **repositório**: uma pasta online, com o histórico de todas as alterações. 
 
 O Codespaces liga-se ao teu repositório.
 
@@ -49,4 +49,4 @@ O Codespaces liga-se ao teu repositório.
 
 ---
 
-Podes testar uma versão demo com alguns extras do que podes criar aqui: [abrir demo](https://tumo-jslab-demo.vercel.app/)
+Podes testar uma versão demo com alguns extras do que podes criar aqui: [abrir demo](https://jszerojogo.vercel.app/demo/)
