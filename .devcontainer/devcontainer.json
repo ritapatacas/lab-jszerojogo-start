@@ -32,5 +32,5 @@
     }
   },
   "postCreateCommand": "git config commit.template .gitmessage && git config core.hooksPath .githooks && chmod +x .githooks/prepare-commit-msg",
-  "postStartCommand": "curl -fsSL https://ritapatacas.github.io/tumo-jslab/tumo-jslab.d.ts -o /tmp/tumo-jslab.d.ts && mv /tmp/tumo-jslab.d.ts tumo-jslab.d.ts || true"
+  "postStartCommand": "curl -fsSL https://ritapatacas.github.io/lab-jszerojogo/jszerojogo.d.ts -o /tmp/jszerojogo.d.ts && mv /tmp/jszerojogo.d.ts jszerojogo.d.ts || true"
 }
